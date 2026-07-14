@@ -22,3 +22,27 @@ li {
 }
 
 /* body */
+
+.b1 {
+  padding: 80px 0;
+  display: flex;
+}
+
+.left {
+  padding-right: 60px;
+}
+
+.left h1 {
+  font-size: 48px;
+}
+
+img {
+  width: 400px;
+  height: auto;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 5px;
+  border-style: none;
+}
